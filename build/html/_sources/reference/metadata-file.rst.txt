@@ -36,9 +36,9 @@ Metadata file
         Collection location may be provided here.
 
     **Image Name / Image ID**
-        Specimen image file name (may be left blank). Image ID: [TBD]
+        Specimen image file name and image ID (may be left blank).
 
-    The negative control (well H12) is left blank, except for Sample ID.
+        The negative control (well H12) is left blank, except for Sample ID.
 
     *Metabarcoding workflow only*:
 
@@ -48,4 +48,4 @@ Metadata file
     **Collection Start Date / End Date**
         e.g., 20-Dec-2024
 
-    Controls are not included in the Metabarcoding metadata file.
+        Controls are not included in the Metabarcoding metadata file.

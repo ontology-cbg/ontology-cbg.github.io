@@ -31,7 +31,7 @@ The Mapping file is used in **DNA Barcoding** Custom Mode and both **Metabarcodi
     *DNA Barcoding Custom Mode only*:
 
     **File Name**
-        [TBD] May be left blank.
+        May be left blank.
 
     *Metabarcoding workflow only*:
 
@@ -42,7 +42,7 @@ The Mapping file is used in **DNA Barcoding** Custom Mode and both **Metabarcodi
         Indicate negative controls using "1", otherwise use "0" for all other values.
 
     **Positive Control**
-        Placeholder for future implementation of positive control. For now, enter 0 for all values.
+        Not currently used. Enter 0 for all values.
 
     **Custom ID** (Kit Mode only)
         Unique string to give to well/row (e.g., 1, 2, 3...).

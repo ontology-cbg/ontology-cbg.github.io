@@ -153,9 +153,10 @@
 </dd>
 <dt><strong>Minimum identity for COI BIN search (%)</strong></dt><dd><p>Threshold to keep matches to BINs in the final database, regardless of ‘formal’ BIN assignment. Matches below this threshold are labeled “NO MATCH” in the final data.</p>
 </dd>
-<dt><strong>Minimum rank match taxonomic level</strong></dt><dd><p>Taxonomic rank (e.g., Order). [TBD]</p>
+<dt><strong>Minimum rank match taxonomic level</strong></dt><dd><p>Taxonomic rank (e.g., Order). The rank listed here will be the lowest considered during barcoding.
+However, if the corresponding taxonomic column is left blank, it will default to the information provided in the the next highest taxonomic column (e.g., Order -&gt; Class) that contains descriptive text.</p>
 </dd>
-<dt><strong>Reproducible identification (Yes/No)</strong></dt><dd><p>Enter Yes or No (default: No). [TBD]</p>
+<dt><strong>Reproducible identification (Yes/No)</strong></dt><dd><p>Enter Yes or No (default: No). When, reproducible will use the same seed, but cannot use multithreading for all processes and will likely cause ONTOLOGY to run more slowly.</p>
 </dd>
 </dl>
 </div>

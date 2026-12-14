@@ -43,7 +43,7 @@ The fields are required unless specified as *Optional*. ONTOLOGY uses user-suppl
 * **LATITUDE:** (*Optional*, recommended) Numeric; Decimal degrees only (DD.DDDD)
 * **LONGITUDE:** (*Optional*, recommended) Numeric; Decimal degrees only (DD.DDDD)
 * **Image Name:** (*Optional*) User-supplied image name, with or without file extension; if left blank ONTOLOGY will assume images are supplied in a logical order
-* **Image ID:** (*Optional*) [TBD]
+* **Image ID:** (*Optional*) May be left blank
 
 ---------------
 Upload metadata
@@ -65,7 +65,7 @@ For large specimens that are too big to place whole into a DNA extraction plate,
 Label
 -----
 
-ONTOLOGY will generate physical labels that can be printed and affixed to specimens. We reccomend printing on cardstock paper. <More to come>
+ONTOLOGY will generate physical labels that can be printed and affixed to specimens. We reccomend printing on cardstock paper.
 
 
 ----------
@@ -74,7 +74,7 @@ Photograph
 
 ONTOLOGY accepts photographs in .jpg format only.
 
-After specimens are arrayed, take a photograph of each one. Taking photograhps in order, from A01 to A12 then B01 to B12, etc., to H11, and retaining only one photograph per specimen, will minimize the need to organize files. See [photography guide] for tips on taking photographs.
+After specimens are arrayed, take a photograph of each one. Taking photograhps in order, from A01 to A12 then B01 to B12, etc., to H11, and retaining only one photograph per specimen, will minimize the need to organize files.
 
 We strongly reccomend that you organize images into folders by plate, generate exactly the number of images as specimens on the corresponding plate, and ensure images are named so that they sort alphanumberically from A01 to H11. For example if you used all 10 plates in a Run, a well-organised folder structure could be:
 

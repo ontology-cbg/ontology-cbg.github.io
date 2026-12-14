@@ -45,7 +45,9 @@ A guide to the columns of the Bioinformatics Parameters (Bulk Input) file. Downl
         Threshold to keep matches to BINs in the final database, regardless of 'formal' BIN assignment. Matches below this threshold are labeled "NO MATCH" in the final data.
 
     **Minimum rank match taxonomic level**
-        Taxonomic rank (e.g., Order). [TBD]
+        Taxonomic rank (e.g., Order). The rank listed here will be the lowest considered during barcoding. 
+        However, if the corresponding taxonomic column is left blank, it will default to the information provided in the the next highest taxonomic column (e.g., Order -> Class) that contains descriptive text.
 
     **Reproducible identification (Yes/No)**
-        Enter Yes or No (default: No). [TBD]
+        Enter Yes or No (default: No). When, reproducible will use the same seed, but cannot use multithreading for all processes and will likely cause ONTOLOGY to run more slowly. 
+        

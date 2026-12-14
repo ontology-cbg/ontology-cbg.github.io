@@ -45,7 +45,6 @@ The length of analysis depends on three things:
 	2. Quantity of sequence data—faster with fewer reads
 	3. Biological complexity—faster with fewer ASVs per sample
 
-Detailed documentation can be found [link tbd]
 
 
 .. EMINE we must do this: Re-run only ID if user changes reference library.
