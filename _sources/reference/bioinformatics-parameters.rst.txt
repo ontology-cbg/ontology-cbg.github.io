@@ -4,12 +4,12 @@
 Bioinformatics parameters
 =========================
 
-A guide to the column names of the Bioinformatics Parameters worksheets
+A guide to the columns of the Bioinformatics Parameters (Bulk Input) file. Download it with **Download Bulk Input** next to **Bioinformatics Parameters** on the *RUN SETUP* screen. Default values differ between **DNA Barcoding** and **Metabarcoding**; we recommend running with the defaults first.
 
 .. container:: file-guide
 
     **Primer set name**
-        Name of corresponding primer sequences.
+        Name of corresponding primer sequences. In Custom Modes, must match the Primer Set Name in the :ref:`Mapping file <mapping-file>`.
 
     **Fw/Rv Primer Sequence**
         Nucleotide sequence string.
@@ -21,13 +21,13 @@ A guide to the column names of the Bioinformatics Parameters worksheets
         Minimum / maximum desired final amplicon length (no primers/UMIs)
 
     **Primary OTU clustering threshold (%)**
-        Threshold for clustering OTUs within samples (i.e., across replicates of the same sample). Somewhat akin to denoising ASVs.
+        Threshold for clustering OTUs within samples (i.e., across replicates of the same sample in **Metabarcoding**). Somewhat akin to denoising ASVs.
 
     **Secondary OTU clustering threshold (%)**
         Threshold for final OTU clustering across samples.
 
     **Minimum # reads per OTU**
-        OTUs below this read count are discarded (e.g., 2)
+        OTUs below this read count are discarded. Default: 5 (**DNA Barcoding**) or 3 (**Metabarcoding**).
 
     **Identification confidence (%)**
         SINTAX confidence cutoff (0–100)
@@ -36,10 +36,16 @@ A guide to the column names of the Bioinformatics Parameters worksheets
         In proportion of total base pairs (e.g., 0.125). UMI error rate used during demultiplexing.
 
     **UMI min overlap**
-        In # of base pairs (e.g., 12). Used during demultiplexing. We recommend 0.75*Total Umi length for UMIs ≥12 nucleotides, and Total UMI lenth for UMIs <12 nucleotides.
+        In proportion of total UMI length (e.g., 0.75). Used during demultiplexing. We recommend 0.75 for UMIs ≥12 nucleotides, and 1 for UMIs <12 nucleotides.
 
     **Fw /Rv Primer min overlap**
-        In # of base pairs (e.g., 12). We recommend 0.75*Total Fw or Rv Primer length
+        In proportion of total Fw or Rv Primer length (e.g., 0.75). We recommend 0.75.
 
-    **COI BIN match threshold (%)**
+    **Minimum identity for COI BIN search (%)**
         Threshold to keep matches to BINs in the final database, regardless of 'formal' BIN assignment. Matches below this threshold are labeled "NO MATCH" in the final data.
+
+    **Minimum rank match taxonomic level**
+        Taxonomic rank (e.g., Order). [TBD]
+
+    **Reproducible identification (Yes/No)**
+        Enter Yes or No (default: No). [TBD]
