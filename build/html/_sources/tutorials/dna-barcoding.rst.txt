@@ -11,7 +11,7 @@ Because the 'Implement' stage is hands-on, this tutorial does not go into high l
 
 The advanced user modules simplify **PREPARE**, skip **IMPLEMENT**, and include the full **ANALYZE**. Therefore, the tutorials for the advanced user modules only focus on **PREPARE**.
 
-Note: With all modes, please refrain from naming samples with terminology used frequently for controls. These include any capitalization of 'pos, 'positive', ''neg', ''negative', & 'control'
+Note: With all modes, please refrain from naming samples with terminology used frequently for controls. These include any capitalization of 'pos', 'positive', 'neg', 'negative', 'blank', & 'control'
 
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 Standard mode (with ONTOLOGY kit)
@@ -23,7 +23,7 @@ Open ONTOLOGY and select **DNA Barcoding**
 
     a. Select **New Run**
     b. For *Run name*, you can enter anything you'd like, but we suggest **DBC_Full_Tutorial**
-    c. For *Batch ID*, enter exactly **OAT001**, and leave the marker as COI and the primer as AR01.
+    c. For *Batch ID*, enter exactly **OAT001**, and leave the marker as COI and the primer as COI-5P.
     d. Click **Initialize**.
     e. The next three screens indicate the current plate being prepared and provide workflow and specimen information. Click the forward arrow (->) several times to proceed through the workflow until you arrive at the **Array** screen. Here you will see an option to Download a prepared **Metadata Template** file that may be edited and re-uploaded on future uses. Please take a moment to download and review the file. 
     For now, you do not need to change this file, but it may be used to compare with the completed Metadata files we have provided (**metadata_sheet_for_01.xlsx**), which will be used for upload on the next screen. 
@@ -36,13 +36,13 @@ Open ONTOLOGY and select **DNA Barcoding**
         * **Custom ID:** Provide a memorable 'working name' to each cell in the *Custom ID* field. This may match the naming convention you have used for sample collection and organization. 
         The only requirement is that these must be unique identifiers for each row (e.g., 1,2,3...).
         * **Kingdom/Phylum/Class/Order** fields: Change these fields as needed to represent what is known about your samples. For taxonomic inference, all fields up to *Order* must be filled in.
-        * **Country:** Enter country name only.
+        * **Country/Ocean:** Enter country or ocean name only.
         * **All fields:** For each plate, Well H12 is designated as the Negative Control well. The Negative Control must remain blank for all fields, excluding *Sample ID*.
         
         **Optional fields:** We highly recommend that you fill out the *Collectors, Collection Date, Latitude,* and *Longitude* fields, though they are not required for ONTOLOGY to run.
         Please refer to the provided **metadata_sheet_for_01.xlsx** for suggested formatting.
 
-    f. Click the forward arrow once more to uploade prepared metadata file.
+    f. Click the forward arrow once more to upload prepared metadata file.
 
         * Select **Choose File**
         * Navigate to 'DNAbarcode_standard_tutorial/metadata'
@@ -65,7 +65,7 @@ Open ONTOLOGY and select **DNA Barcoding**
 
     i. Review the Plate Summary page. The user can use the 'Edit' buttons to make changes to the metadata, if desired.
     j. Select "Yes, add another plate (repeat Prepare Specimens)"
-    k. Repeat Steps **f** to **i** above, but choose **metadata_sheet_for_02.xlsx**, **array_02.jpg**, and the images in the 'plate2' older.
+    k. Repeat Steps **f** to **i** above, but choose **metadata_sheet_for_02.xlsx**, **array_02.jpg**, and the images in the 'plate2' folder.
     l. Review the summary sheet—all wells on both plates should be green—and then select **No, all specimens processed**.
 
 2. **IMPLEMENT**
@@ -96,18 +96,18 @@ Open ONTOLOGY and select **DNA Barcoding**
     e. On the next page, type your email and the desired BOLD project code and then click **Submit data package** (note, the tutorial data will not go to BOLD)
     f. The *RUN SUMMARY* page summarises the details of the completed run.
 
-    .. Forward arrow should not be clickable before analysis has completed. Also, for provided metadata_sheet_for_01.xlsx, MAKE SURE IT HAS KINGDOM COLUMN AND BATCH ID MATCHES.
+    .. Forward arrow should not be clickable before analysis has completed.
 
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 Advanced user (with ONTOLOGY kit)
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Open ONTOLOGY and select **DNA Barcoding**. [Do not select **New Run** yet]. Then, select the **Switch to Advanced Mode** button (S <--> A image) on the right side to launch the advanced used module.
+Open ONTOLOGY and select **DNA Barcoding**. [Do not select **New Run** yet]. Then, select the **Switch to Advanced Mode** button (S <--> A image) on the right side to launch the advanced user module.
 
 1. **PREPARE**
 
     a. Click the forward (-->) arrow until the *RUN SETUP* screen. For *Run name*, you can enter anything you'd like, but we suggest 'DBC_Advanced_Tutorial'
-    b. In the *Kit Info* fields, enter **OAT001** as the batch ID and leave the marker as **COI** and the primer as **AR01**. 
+    b. In the *Kit Info* fields, enter **OAT001** as the batch ID and leave the marker as **COI** and the primer as **COI-5P**. 
     c. Check boxes 1 and 2 for 'Select Plate(s)' to indicate number of plates that are being assessed.
     d. Click 'Initialize'.
     e. Click 'Download Blank' next to *Metadata*. Please take a moment to download and review the file. 
@@ -121,16 +121,16 @@ Open ONTOLOGY and select **DNA Barcoding**. [Do not select **New Run** yet]. The
         * **Custom ID:** Provide a memorable 'working name' to each cell in the *Custom ID* field. This may match the naming convention you have used for sample collection and organization. 
         The only requirement is that these must be unique identifiers for each row (e.g., 1,2,3...).
         * **Kingdom/Phylum/Class/Order** fields: Change these fields as needed to represent what is known about your samples. For taxonomic inference, all fields up to *Order* must be filled in.
-        * **Country** Enter country name only.
+        * **Country/Ocean:** Enter country or ocean name only.
         * **All fields:** For each plate, Well H12 is designated as the Negative Control well. The Negative Control must remain blank for all fields, excluding *Sample ID*.
         
         **Optional fields:** We highly recommend that you fill out the *Collectors, Collection Date, Latitude,* and *Longitude* fields, though they are not required for ONTOLOGY to run.
         Please refer to the provided **metadata_sheet_for_all.xlsx** for suggested formatting.
 
     f. Click the forward arrow once more.
-    g. Select 'Upload Metadata' and then select the 'DNAbarcode_advanced_tutorial/metadata_sheet_for_all.xlsx' file we provided (not the ONTOLOGY-generated template you downloaded)
+    g. Select 'Upload Metadata' and then select the 'DNAbarcode_advanced_tutorial/metadata/metadata_sheet_for_all.xlsx' file we provided (not the ONTOLOGY-generated template you downloaded)
     h. Select specimen images, then select the 'DNAbarcode_advanced_tutorial/specimen_images' folder
-    i. Select 'DNAbarcode_advanced_tutorial/array images', then select all files in the folder
+    i. Select 'DNAbarcode_advanced_tutorial/array_images', then select all files in the folder
     j. To progress to **Analyze**:
         
         * Click the forward arrow
@@ -139,18 +139,15 @@ Open ONTOLOGY and select **DNA Barcoding**. [Do not select **New Run** yet]. The
 
 2. **ANALYZE**
 
-*Analyze is identical to the full walkthrough; see Standard Mode*
-
-.. link to above?
-.. make sure we have specimen and array image files.
+*Analyze is identical to the full walkthrough; see Standard Mode. Use the 'DNAbarcode_advanced_tutorial/fastq_file' folder.*
 
 
 ^^^^^^^^^^^
 Custom mode 
 ^^^^^^^^^^^
 
-Open ONTOLOGY and select **DNA Barcoding**. Then, select the **Switch to Advanced Mode** button (S <--> A image) on the right side to launch the advanced used module.
-Because Custom Mode is similar to Kit mode, we encourage you to use your own data to get the most out of this tutorial.  However, you may also use the data provided in 'DNAbarcode_custom_tutorial' to simulate running your own data. 
+Open ONTOLOGY and select **DNA Barcoding**. Then, select the **Switch to Advanced Mode** button (S <--> A image) on the right side to launch the advanced user module.
+Because Custom Mode is similar to Advanced mode, we encourage you to use your own data to get the most out of this tutorial.  However, you may also use the data provided in 'DNAbarcode_custom_tutorial' (**mapping_file.xlsx**, **metadata_file.xlsx**, and **parameters.xlsx**) to simulate running your own data. 
     
 1. **PREPARE**
 
@@ -165,20 +162,20 @@ Because Custom Mode is similar to Kit mode, we encourage you to use your own dat
     e. Fill in Mapping Template File. 
 
         * Note that you MUST provide your own UMI and primer sequences in custom mode. 
-        * Example row: Plate ID = 1 (for 96 samples or less), Well ID = B01, Sample ID = Study1_Sample2, Primer Set Name = AR01.
+        * Example row: Plate ID = 1 (for 96 samples or less), Well ID = B01, Sample ID = Study1_Sample2, Forward UMI / Reverse UMI = your UMI sequences, File Name = blank, Primer Set Name = C_LepFol.
         * Note: Plate IDs must only be a number, e.g., 2 or 24.
     
     f. Upload Mapping File. Then, for *Metadata*, click 'Download Blank'. 
-    g. Fill in the Metadata file, which should correspond with the Mapping file. NOTE: do not change the Sample ID or Custom ID fields. The Kingdom/Phylum/Class/Order fields are required for taxonomic inference. 
+    g. Fill in the Metadata file, which should correspond with the Mapping file. NOTE: do not change the Sample ID or Custom ID fields. The Custom ID is your Mapping file Sample ID, and the Sample ID adds the plate and well (e.g., Study1_Sample2-01-B01). The Kingdom/Phylum/Class/Order fields are required for taxonomic inference. 
     h. Upload Metadata File.
     i. Click the writing icon next to **Bioinformatics Parameters**.
     j. [Advised] **Download Bulk Input** file, check for correctness, make any necessary edits, and re-upload using **Upload Bulk Input file** button. 
 
         * Parameters can also be edited directly in the ONTOLOGY window.
-        * A guide to the parameters is available in the *PREPARE* document of the ONTOLOGY tutorial.
+        * A guide to the parameters is available in :ref:`Bioinformatics parameters <bioinformatics-parameters>`.
 
 2. **ANALYZE**
 
-*Analyze is identical to the full walkthrough; see Standard Mode*
+*Analyze is identical to the full walkthrough; see Standard Mode. The tutorial fastq file is in the 'DNAbarcode_custom_tutorial' folder itself.*
 
 ..

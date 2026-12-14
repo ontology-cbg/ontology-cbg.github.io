@@ -26,24 +26,24 @@ A filled ONTOLOGY Metadata Template (`*`.xlsx) is required for analysis of each 
 
 Before downloading metadata, you may select 'Autopopulate metadata' to pre-fill some parts of the metadata, for example if all (or nearly all) of your specimens are Insects, you can pre-fill *Phylum* to Arthropoda and *Class* to Insecta. The fields will remain filled for all other plates in the batch. 
 
-The fields are required unless specified as *Optional*. ONTOLOGY uses user-supplied taxonomic assignments to screen for contamination. Some columns are omitted from **Metabarcoding** analysis.
+The fields are required unless specified as *Optional*. ONTOLOGY uses user-supplied taxonomic assignments to screen for contamination. **Metabarcoding** uses a different, shorter metadata file (see :ref:`Metadata file <metadata-file>`).
 
 * **SAMPLE ID:** ID that is informative to ONTOLOGY; *Do not edit*
 * **CUSTOM ID:** User-supplied ID for the specimen
+* **KINGDOM:** The organism's kingdom
 * **PHYLUM:** The organism's phylum
 * **CLASS:** The organism's taxonomic class
 * **ORDER:** The organism's taxonomic order
 * **FAMILY:** (*Optional*) The organism's taxonomic family
-* **SUBFAMILY:** (*Optional*) The organism's taxonomic subfamily
 * **GENUS:** (*Optional*) The organism's genus
 * **SPECIES:** (*Optional*) The species name (including genus)
-* **COLLECTORS:** Name of collectors tied to the specimen
-* **COLLECTION DATE:** Date that the specimen was captured (for a range of dates, put the end)
-* **LATITUDE:** Numeric; Decimal degrees only (DD.DDDD)
-* **LONGITUDE:** Numeric; Decimal degrees only (DD.DDDD)
-* **NO LABEL:** Binary, input '1' to skip generating a paper label for this specimen
-* **Image Name:** User-supplied image name, with or without file extension; if left blank ONTOLOGY will assume images are supplied in a logical order
-* **Image ID:** [TBD]
+* **COLLECTORS:** (*Optional*, recommended) Name of collectors tied to the specimen
+* **COLLECTION DATE:** (*Optional*, recommended) Date that the specimen was captured, e.g., 03-Dec-2024 (for a range of dates, put the end)
+* **COUNTRY/OCEAN:** Country or ocean where the specimen was collected
+* **LATITUDE:** (*Optional*, recommended) Numeric; Decimal degrees only (DD.DDDD)
+* **LONGITUDE:** (*Optional*, recommended) Numeric; Decimal degrees only (DD.DDDD)
+* **Image Name:** (*Optional*) User-supplied image name, with or without file extension; if left blank ONTOLOGY will assume images are supplied in a logical order
+* **Image ID:** (*Optional*) [TBD]
 
 ---------------
 Upload metadata
@@ -72,7 +72,7 @@ ONTOLOGY will generate physical labels that can be printed and affixed to specim
 Photograph
 ----------
 
-ONTOLOGY accepts photographs in .jpg, .png, and .tif formats.
+ONTOLOGY accepts photographs in .jpg format only.
 
 After specimens are arrayed, take a photograph of each one. Taking photograhps in order, from A01 to A12 then B01 to B12, etc., to H11, and retaining only one photograph per specimen, will minimize the need to organize files. See [photography guide] for tips on taking photographs.
 

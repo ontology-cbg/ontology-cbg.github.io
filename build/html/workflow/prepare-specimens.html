@@ -139,24 +139,24 @@
 <p>Specimens being mounted into microplates should be placed in EtOH.</p>
 <p>A filled ONTOLOGY Metadata Template (<cite>*</cite>.xlsx) is required for analysis of each plate. It is typically most straightforward to download and fill the sheet while arraying specimens.</p>
 <p>Before downloading metadata, you may select ‘Autopopulate metadata’ to pre-fill some parts of the metadata, for example if all (or nearly all) of your specimens are Insects, you can pre-fill <em>Phylum</em> to Arthropoda and <em>Class</em> to Insecta. The fields will remain filled for all other plates in the batch.</p>
-<p>The fields are required unless specified as <em>Optional</em>. ONTOLOGY uses user-supplied taxonomic assignments to screen for contamination. Some columns are omitted from <strong>Metabarcoding</strong> analysis.</p>
+<p>The fields are required unless specified as <em>Optional</em>. ONTOLOGY uses user-supplied taxonomic assignments to screen for contamination. <strong>Metabarcoding</strong> uses a different, shorter metadata file (see <a class="reference internal" href="../reference/metadata-file.html#metadata-file"><span class="std std-ref">Metadata file</span></a>).</p>
 <ul class="simple">
 <li><p><strong>SAMPLE ID:</strong> ID that is informative to ONTOLOGY; <em>Do not edit</em></p></li>
 <li><p><strong>CUSTOM ID:</strong> User-supplied ID for the specimen</p></li>
+<li><p><strong>KINGDOM:</strong> The organism’s kingdom</p></li>
 <li><p><strong>PHYLUM:</strong> The organism’s phylum</p></li>
 <li><p><strong>CLASS:</strong> The organism’s taxonomic class</p></li>
 <li><p><strong>ORDER:</strong> The organism’s taxonomic order</p></li>
 <li><p><strong>FAMILY:</strong> (<em>Optional</em>) The organism’s taxonomic family</p></li>
-<li><p><strong>SUBFAMILY:</strong> (<em>Optional</em>) The organism’s taxonomic subfamily</p></li>
 <li><p><strong>GENUS:</strong> (<em>Optional</em>) The organism’s genus</p></li>
 <li><p><strong>SPECIES:</strong> (<em>Optional</em>) The species name (including genus)</p></li>
-<li><p><strong>COLLECTORS:</strong> Name of collectors tied to the specimen</p></li>
-<li><p><strong>COLLECTION DATE:</strong> Date that the specimen was captured (for a range of dates, put the end)</p></li>
-<li><p><strong>LATITUDE:</strong> Numeric; Decimal degrees only (DD.DDDD)</p></li>
-<li><p><strong>LONGITUDE:</strong> Numeric; Decimal degrees only (DD.DDDD)</p></li>
-<li><p><strong>NO LABEL:</strong> Binary, input ‘1’ to skip generating a paper label for this specimen</p></li>
-<li><p><strong>Image Name:</strong> User-supplied image name, with or without file extension; if left blank ONTOLOGY will assume images are supplied in a logical order</p></li>
-<li><p><strong>Image ID:</strong> [TBD]</p></li>
+<li><p><strong>COLLECTORS:</strong> (<em>Optional</em>, recommended) Name of collectors tied to the specimen</p></li>
+<li><p><strong>COLLECTION DATE:</strong> (<em>Optional</em>, recommended) Date that the specimen was captured, e.g., 03-Dec-2024 (for a range of dates, put the end)</p></li>
+<li><p><strong>COUNTRY/OCEAN:</strong> Country or ocean where the specimen was collected</p></li>
+<li><p><strong>LATITUDE:</strong> (<em>Optional</em>, recommended) Numeric; Decimal degrees only (DD.DDDD)</p></li>
+<li><p><strong>LONGITUDE:</strong> (<em>Optional</em>, recommended) Numeric; Decimal degrees only (DD.DDDD)</p></li>
+<li><p><strong>Image Name:</strong> (<em>Optional</em>) User-supplied image name, with or without file extension; if left blank ONTOLOGY will assume images are supplied in a logical order</p></li>
+<li><p><strong>Image ID:</strong> (<em>Optional</em>) [TBD]</p></li>
 </ul>
 </section>
 <section id="upload-metadata">
@@ -174,7 +174,7 @@
 </section>
 <section id="photograph">
 <h2>Photograph<a class="headerlink" href="#photograph" title="Link to this heading"></a></h2>
-<p>ONTOLOGY accepts photographs in .jpg, .png, and .tif formats.</p>
+<p>ONTOLOGY accepts photographs in .jpg format only.</p>
 <p>After specimens are arrayed, take a photograph of each one. Taking photograhps in order, from A01 to A12 then B01 to B12, etc., to H11, and retaining only one photograph per specimen, will minimize the need to organize files. See [photography guide] for tips on taking photographs.</p>
 <p>We strongly reccomend that you organize images into folders by plate, generate exactly the number of images as specimens on the corresponding plate, and ensure images are named so that they sort alphanumberically from A01 to H11. For example if you used all 10 plates in a Run, a well-organised folder structure could be:</p>
 <div class="highlight-text notranslate"><div class="highlight"><pre><span></span>.
