@@ -26,7 +26,7 @@ Open ONTOLOGY and select **DNA Barcoding**
     c. For *Batch ID*, enter exactly **OAT001**, and leave the marker as COI and the primer as COI-5P.
     d. Click **Initialize**.
     e. The next three screens indicate the current plate being prepared and provide workflow and specimen information. Click the forward arrow (->) several times to proceed through the workflow until you arrive at the **Array** screen. Here you will see an option to Download a prepared **Metadata Template** file that may be edited and re-uploaded on future uses. Please take a moment to download and review the file. 
-    For now, you do not need to change this file, but it may be used to compare with the completed Metadata files we have provided (**metadata_sheet_for_01.xlsx**), which will be used for upload on the next screen. 
+       For now, you do not need to change this file, but it may be used to compare with the completed Metadata files we have provided (**metadata_sheet_for_01.xlsx**), which will be used for upload on the next screen. 
 
         **REQUIREMENTS FOR THE METADATA SHEET:**
         Upon using your own data, you will need to edit the metadata sheet yourself. After downloading the template metadata sheet.
@@ -34,7 +34,7 @@ Open ONTOLOGY and select **DNA Barcoding**
         
         * **Sample ID:** Do not make any changes to data in the *Sample ID* field.
         * **Custom ID:** Provide a memorable 'working name' to each cell in the *Custom ID* field. This may match the naming convention you have used for sample collection and organization. 
-        The only requirement is that these must be unique identifiers for each row (e.g., 1,2,3...).
+          The only requirement is that these must be unique identifiers for each row (e.g., 1,2,3...).
         * **Kingdom/Phylum/Class/Order** fields: Change these fields as needed to represent what is known about your samples. For taxonomic inference, all fields up to *Order* must be filled in.
         * **Country/Ocean:** Enter country or ocean name only.
         * **All fields:** For each plate, Well H12 is designated as the Negative Control well. The Negative Control must remain blank for all fields, excluding *Sample ID*.
@@ -111,7 +111,7 @@ Open ONTOLOGY and select **DNA Barcoding**. [Do not select **New Run** yet]. The
     c. Check boxes 1 and 2 for 'Select Plate(s)' to indicate number of plates that are being assessed.
     d. Click 'Initialize'.
     e. Click 'Download Blank' next to *Metadata*. Please take a moment to download and review the file. 
-    For now, you do not need to change this file, but it may be used to compare with the completed Metadata files we have provided (**metadata_sheet_for_all.xlsx**), which will be used for upload on the next screen. 
+       For now, you do not need to change this file, but it may be used to compare with the completed Metadata files we have provided (**metadata_sheet_for_all.xlsx**), which will be used for upload on the next screen. 
     
         **REQUIREMENTS FOR THE METADATA SHEET:**
         Upon using your own data, you will need to edit the metadata sheet yourself. After downloading the template metadata sheet.
@@ -119,7 +119,7 @@ Open ONTOLOGY and select **DNA Barcoding**. [Do not select **New Run** yet]. The
 
         * **Sample ID:** Do not make any changes to data in the *Sample ID* field.
         * **Custom ID:** Provide a memorable 'working name' to each cell in the *Custom ID* field. This may match the naming convention you have used for sample collection and organization. 
-        The only requirement is that these must be unique identifiers for each row (e.g., 1,2,3...).
+          The only requirement is that these must be unique identifiers for each row (e.g., 1,2,3...).
         * **Kingdom/Phylum/Class/Order** fields: Change these fields as needed to represent what is known about your samples. For taxonomic inference, all fields up to *Order* must be filled in.
         * **Country/Ocean:** Enter country or ocean name only.
         * **All fields:** For each plate, Well H12 is designated as the Negative Control well. The Negative Control must remain blank for all fields, excluding *Sample ID*.

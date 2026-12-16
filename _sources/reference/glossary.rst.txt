@@ -27,5 +27,8 @@ Glossary
     OTU
         Operational Taxonomic Unit - A working definition for a taxon from sequence data that groups sequences with high similarity, but not as high as ASV (i.e., a group of sequences with ~97% sequence similarity).
 
+    Non-target sequences (NTS)
+        NTS are extra sequences (i.e., not the target barcode) generated as a side-effect of DNA barcoding using high throughput sequencing. These sequences may include co-amplified organismal DNA, lab contamination, nuclear pseudogenes, and others. For more information on NTS, please see :ref:`About non-target sequences (NTS) <about-non-target-sequences-nts>`.
+
     hit-picking
         Re-sequencing and re-assessing samples from specific wells.

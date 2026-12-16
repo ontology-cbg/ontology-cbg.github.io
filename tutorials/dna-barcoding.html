@@ -82,6 +82,7 @@
 <li class="toctree-l2"><a class="reference internal" href="../reference/mapping-file.html">Mapping file</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../reference/metadata-file.html">Metadata file</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../reference/bioinformatics-parameters.html">Bioinformatics parameters</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../reference/about-non-target-sequences-nts.html">About non-target sequences</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../reference/glossary.html">Glossary</a></li>
 </ul>
 </li>
@@ -136,13 +137,12 @@
 <ol class="arabic">
 <li><p><strong>PREPARE</strong></p>
 <blockquote>
-<div><ol class="loweralpha simple">
+<div><ol class="loweralpha">
 <li><p>Select <strong>New Run</strong></p></li>
 <li><p>For <em>Run name</em>, you can enter anything you’d like, but we suggest <strong>DBC_Full_Tutorial</strong></p></li>
 <li><p>For <em>Batch ID</em>, enter exactly <strong>OAT001</strong>, and leave the marker as COI and the primer as COI-5P.</p></li>
 <li><p>Click <strong>Initialize</strong>.</p></li>
-</ol>
-<p>e. The next three screens indicate the current plate being prepared and provide workflow and specimen information. Click the forward arrow (-&gt;) several times to proceed through the workflow until you arrive at the <strong>Array</strong> screen. Here you will see an option to Download a prepared <strong>Metadata Template</strong> file that may be edited and re-uploaded on future uses. Please take a moment to download and review the file.
+<li><p>The next three screens indicate the current plate being prepared and provide workflow and specimen information. Click the forward arrow (-&gt;) several times to proceed through the workflow until you arrive at the <strong>Array</strong> screen. Here you will see an option to Download a prepared <strong>Metadata Template</strong> file that may be edited and re-uploaded on future uses. Please take a moment to download and review the file.
 For now, you do not need to change this file, but it may be used to compare with the completed Metadata files we have provided (<strong>metadata_sheet_for_01.xlsx</strong>), which will be used for upload on the next screen.</p>
 <blockquote>
 <div><p><strong>REQUIREMENTS FOR THE METADATA SHEET:</strong>
@@ -150,16 +150,16 @@ Upon using your own data, you will need to edit the metadata sheet yourself. Aft
 <strong>Required Fields:</strong></p>
 <ul class="simple">
 <li><p><strong>Sample ID:</strong> Do not make any changes to data in the <em>Sample ID</em> field.</p></li>
-<li><p><strong>Custom ID:</strong> Provide a memorable ‘working name’ to each cell in the <em>Custom ID</em> field. This may match the naming convention you have used for sample collection and organization.</p></li>
+<li><p><strong>Custom ID:</strong> Provide a memorable ‘working name’ to each cell in the <em>Custom ID</em> field. This may match the naming convention you have used for sample collection and organization.
+The only requirement is that these must be unique identifiers for each row (e.g., 1,2,3…).</p></li>
+<li><p><strong>Kingdom/Phylum/Class/Order</strong> fields: Change these fields as needed to represent what is known about your samples. For taxonomic inference, all fields up to <em>Order</em> must be filled in.</p></li>
+<li><p><strong>Country/Ocean:</strong> Enter country or ocean name only.</p></li>
+<li><p><strong>All fields:</strong> For each plate, Well H12 is designated as the Negative Control well. The Negative Control must remain blank for all fields, excluding <em>Sample ID</em>.</p></li>
 </ul>
-<p>The only requirement is that these must be unique identifiers for each row (e.g., 1,2,3…).
-* <strong>Kingdom/Phylum/Class/Order</strong> fields: Change these fields as needed to represent what is known about your samples. For taxonomic inference, all fields up to <em>Order</em> must be filled in.
-* <strong>Country/Ocean:</strong> Enter country or ocean name only.
-* <strong>All fields:</strong> For each plate, Well H12 is designated as the Negative Control well. The Negative Control must remain blank for all fields, excluding <em>Sample ID</em>.</p>
 <p><strong>Optional fields:</strong> We highly recommend that you fill out the <em>Collectors, Collection Date, Latitude,</em> and <em>Longitude</em> fields, though they are not required for ONTOLOGY to run.
 Please refer to the provided <strong>metadata_sheet_for_01.xlsx</strong> for suggested formatting.</p>
 </div></blockquote>
-<ol class="loweralpha" start="6">
+</li>
 <li><p>Click the forward arrow once more to upload prepared metadata file.</p>
 <blockquote>
 <div><ul class="simple">
@@ -249,13 +249,12 @@ Please refer to the provided <strong>metadata_sheet_for_01.xlsx</strong> for sug
 <ol class="arabic">
 <li><p><strong>PREPARE</strong></p>
 <blockquote>
-<div><ol class="loweralpha simple">
+<div><ol class="loweralpha">
 <li><p>Click the forward (–&gt;) arrow until the <em>RUN SETUP</em> screen. For <em>Run name</em>, you can enter anything you’d like, but we suggest ‘DBC_Advanced_Tutorial’</p></li>
 <li><p>In the <em>Kit Info</em> fields, enter <strong>OAT001</strong> as the batch ID and leave the marker as <strong>COI</strong> and the primer as <strong>COI-5P</strong>.</p></li>
 <li><p>Check boxes 1 and 2 for ‘Select Plate(s)’ to indicate number of plates that are being assessed.</p></li>
 <li><p>Click ‘Initialize’.</p></li>
-</ol>
-<p>e. Click ‘Download Blank’ next to <em>Metadata</em>. Please take a moment to download and review the file.
+<li><p>Click ‘Download Blank’ next to <em>Metadata</em>. Please take a moment to download and review the file.
 For now, you do not need to change this file, but it may be used to compare with the completed Metadata files we have provided (<strong>metadata_sheet_for_all.xlsx</strong>), which will be used for upload on the next screen.</p>
 <blockquote>
 <div><p><strong>REQUIREMENTS FOR THE METADATA SHEET:</strong>
@@ -263,16 +262,16 @@ Upon using your own data, you will need to edit the metadata sheet yourself. Aft
 <strong>Required Fields:</strong></p>
 <ul class="simple">
 <li><p><strong>Sample ID:</strong> Do not make any changes to data in the <em>Sample ID</em> field.</p></li>
-<li><p><strong>Custom ID:</strong> Provide a memorable ‘working name’ to each cell in the <em>Custom ID</em> field. This may match the naming convention you have used for sample collection and organization.</p></li>
+<li><p><strong>Custom ID:</strong> Provide a memorable ‘working name’ to each cell in the <em>Custom ID</em> field. This may match the naming convention you have used for sample collection and organization.
+The only requirement is that these must be unique identifiers for each row (e.g., 1,2,3…).</p></li>
+<li><p><strong>Kingdom/Phylum/Class/Order</strong> fields: Change these fields as needed to represent what is known about your samples. For taxonomic inference, all fields up to <em>Order</em> must be filled in.</p></li>
+<li><p><strong>Country/Ocean:</strong> Enter country or ocean name only.</p></li>
+<li><p><strong>All fields:</strong> For each plate, Well H12 is designated as the Negative Control well. The Negative Control must remain blank for all fields, excluding <em>Sample ID</em>.</p></li>
 </ul>
-<p>The only requirement is that these must be unique identifiers for each row (e.g., 1,2,3…).
-* <strong>Kingdom/Phylum/Class/Order</strong> fields: Change these fields as needed to represent what is known about your samples. For taxonomic inference, all fields up to <em>Order</em> must be filled in.
-* <strong>Country/Ocean:</strong> Enter country or ocean name only.
-* <strong>All fields:</strong> For each plate, Well H12 is designated as the Negative Control well. The Negative Control must remain blank for all fields, excluding <em>Sample ID</em>.</p>
 <p><strong>Optional fields:</strong> We highly recommend that you fill out the <em>Collectors, Collection Date, Latitude,</em> and <em>Longitude</em> fields, though they are not required for ONTOLOGY to run.
 Please refer to the provided <strong>metadata_sheet_for_all.xlsx</strong> for suggested formatting.</p>
 </div></blockquote>
-<ol class="loweralpha" start="6">
+</li>
 <li><p>Click the forward arrow once more.</p></li>
 <li><p>Select ‘Upload Metadata’ and then select the ‘DNAbarcode_advanced_tutorial/metadata/metadata_sheet_for_all.xlsx’ file we provided (not the ONTOLOGY-generated template you downloaded)</p></li>
 <li><p>Select specimen images, then select the ‘DNAbarcode_advanced_tutorial/specimen_images’ folder</p></li>
