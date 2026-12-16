@@ -29,7 +29,7 @@ Kit mode
     e. Select **Upload map** and then select the 'Metabarcode_kit_mode_tutorial/metabarcoding_map.xlsx' file
     f. Accept and proceed past pop-up window that warns of unequal replicate count. This is expected: the blank wells (H10–H12 on each plate) have only one replicate.
     g. Click 'Download Blank' next to *Metadata*. Please take a moment to download and review the file. 
-    For now, you do not need to change this file, but it may be used to compare with the completed Metadata files we have provided (**metabarcoding_metadata.xlsx**)
+       For now, you do not need to change this file, but it may be used to compare with the completed Metadata files we have provided (**metabarcoding_metadata.xlsx**)
     h. Select **Upload Metadata** and then select the 'Metabarcode_kit_mode_tutorial/metabarcoding_metadata.xlsx' file
     i. Click the pencil icon next to **Bioinformatics Parameters** to edit run parameters
 
