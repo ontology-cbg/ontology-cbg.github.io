@@ -186,3 +186,45 @@
 .footer-brand__copyright {
     margin: 0;
 }
+
+/* ---- Information block (.. container:: info-block, e.g. reference/about-non-target-sequences-nts.rst) ---- */
+
+.info-block {
+    margin: 1.2em 0 1.8em;
+    padding: 1.4em 1.8em 0.6em;
+    background: #eaf3fa;
+    border: 1px solid #c5dcee;
+    border-left: 4px solid #2980b9;
+    border-radius: 3px;
+}
+
+/* Space out the points; the theme packs "simple" lists tightly. */
+.rst-content .info-block ol li {
+    margin-bottom: 0.9em;
+    line-height: 1.65;
+    color: #34495e;
+}
+
+.rst-content .info-block ol li > p {
+    margin-bottom: 0;
+}
+
+.rst-content .info-block ol li::marker {
+    color: #1b5e88;
+    font-weight: 700;
+}
+
+/* Sub-points (I, II, III) */
+.rst-content .info-block ol ol {
+    margin-top: 0.8em;
+    margin-bottom: 0;
+}
+
+.rst-content .info-block ol ol li {
+    margin-bottom: 0.7em;
+}
+
+/* The theme forces decimal numbers on every <li>; keep the I, II, III that the source uses. */
+.rst-content .info-block ol.upperroman > li {
+    list-style: upper-roman;
+}

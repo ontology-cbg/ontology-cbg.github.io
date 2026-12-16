@@ -4,6 +4,8 @@
 About non-target sequences
 ==========================
 
+.. container:: info-block
+
     1.	ONTOLOGY DNA Barcoding produces target barcodes and non-target sequences (NTS).
 
     2.	NTS are extra sequences generated as a side-effect of DNA barcoding using high throughput sequencing.
