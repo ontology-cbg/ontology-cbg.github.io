@@ -228,3 +228,13 @@
 .rst-content .info-block ol.upperroman > li {
     list-style: upper-roman;
 }
+
+/* NTS decision tree (bottom of reference/about-non-target-sequences-nts.rst): same width as the info block above it. */
+.rst-content img.nts-figure {
+    display: block;
+    width: 100%;
+    height: auto;
+    margin: 0 0 1.8em;
+    border: 1px solid #c5dcee;
+    border-radius: 3px;
+}

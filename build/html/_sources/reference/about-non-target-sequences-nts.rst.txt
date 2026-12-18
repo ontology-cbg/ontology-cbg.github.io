@@ -30,6 +30,10 @@ About non-target sequences
 
         II.	The association should be supported by several independent detections. Although a single co-occurrence may be coincidental, the repeated detection of sequences from two species is more likely to reflect a genuine biological association. 
         
-        III.	The association should be supported by high-quality sequence data. The association should be supported by NTS that are free of errors and, if protein-coding, should not contain frameshift causing indels or stop codons. Ideally, they should also have a high read depth. NTS supported by read counts similar to those in negative controls are likely to reflect cross-contamination.  
+        III.	The association should be supported by high-quality sequence data. The association should be supported by NTS that are free of errors and, if protein-coding, should not contain frameshift causing indels or stop codons. Ideally, they should also have a high read depth. NTS supported by read counts similar to those in negative controls are likely to reflect cross-contamination.
 
 
+.. image:: /images/NTS_decision_tree.svg
+    :width: 100%
+    :alt: Decision tree showing how ONTOLOGY separates the target barcode from non-target sequences (NTS)
+    :class: nts-figure

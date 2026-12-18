@@ -9,8 +9,8 @@ Uploading to BOLD
 **Note: For DNA Barcoding workflow only**
 
 Once the DNA Barcoding workflow has completed, we encourage you to upload the data package to `BOLD`_. 
-Note: This is mandatory for runs performed with Research Rate or LMIC Research Rate ONTOLOGY kits. 
-ONTOLOGY will package all relevant data for submission to BOLD. Once submitted, you will receive an email confirmation, and a CBG staffmember will contact you when your data is online (typically within 1-2 business days). Once your data is online, you will be able to perform further analyses on `BOLD`_.
+Note: This is mandatory for runs performed with Research Rate or LMIC Research Rate ONTOLOGY kits. BOLD upload is not supported by ONTOLOGY if run in Custom Mode. To request assistance for Custom Mode data uploads, please email the ONTOLOGY team at support@ontology.bio. Requests are handled at the discretion of the ONTOLOGY team. 
+ONTOLOGY will package all relevant data for submission to BOLD. Once submitted, you will receive an email confirmation, and a CBG staff member will contact you when your data is online (typically within 1-2 business days). Once your data is online, you will be able to perform further analyses on `BOLD`_.
 
 **The following must be completed prior to data package upload:**
     1. Create an account on `BOLD`_ (https://boldsystems.org/). See `here`_ for details on creating accounts and projects.
