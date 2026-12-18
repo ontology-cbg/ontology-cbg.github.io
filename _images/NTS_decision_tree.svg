@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="468pt" height="573pt" viewBox="0 0 468 573">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+<path d="M 0 1 L 9 5 L 0 9 z" fill="#8A929C"/></marker></defs>
+<rect width="468" height="573" fill="#FFFFFF"/>
+<text x="234.0" y="22.0" font-family="Arial,Helvetica,sans-serif" font-size="17" fill="#000000" text-anchor="middle" font-weight="700" font-style="normal">Barcode Inference (NTS Decision Tree)</text>
+<rect x="60.0" y="40" width="180" height="26.5" rx="13.25" fill="#DCEAF7" stroke="#9FC3E0" stroke-width="1"/>
+<text x="150.0" y="56.5" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#000000" text-anchor="middle" font-weight="700" font-style="normal">Each OTU in a sample</text>
+<rect x="194" y="83.0" width="200" height="41.0" rx="3" fill="#FFFFFF" stroke="#C9CED6" stroke-width="1" stroke-dasharray="3 2"/>
+<text x="294.0" y="99.5" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#000000" text-anchor="middle" font-weight="400" font-style="normal">Low-read secondary OTUs of the</text>
+<text x="294.0" y="114.0" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#000000" text-anchor="middle" font-weight="400" font-style="normal">dominant OTU's order removed</text>
+<path d="M 150.0 103.5 L 194.0 103.5" fill="none" stroke="#8A929C" stroke-width="1" marker-end="url(#a)"/>
+<path d="M 150.0 66.5 L 150.0 118.5" fill="none" stroke="#8A929C" stroke-width="1"/>
+<path d="M 150.0 118.5 L 150.0 140.5" fill="none" stroke="#8A929C" stroke-width="1" marker-end="url(#a)"/>
+<polygon points="32.0,153.8 45.0,140.5 255.0,140.5 268.0,153.8 255.0,167.0 45.0,167.0" fill="#F4F5F7" stroke="#C9CED6" stroke-width="1"/>
+<text x="150.0" y="157.0" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#000000" text-anchor="middle" font-weight="700" font-style="normal">Kingdom assigned?</text>
+<path d="M 150.0 167.0 L 150.0 189.0" fill="none" stroke="#8A929C" stroke-width="1" marker-end="url(#a)"/>
+<text x="156.0" y="182.0" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#000000" text-anchor="start" font-weight="400" font-style="normal">Yes</text>
+<polygon points="32.0,202.2 45.0,189.0 255.0,189.0 268.0,202.2 255.0,215.5 45.0,215.5" fill="#F4F5F7" stroke="#C9CED6" stroke-width="1"/>
+<text x="150.0" y="205.5" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#000000" text-anchor="middle" font-weight="700" font-style="normal">Taxonomy match?</text>
+<path d="M 150.0 215.5 L 150.0 237.5" fill="none" stroke="#8A929C" stroke-width="1" marker-end="url(#a)"/>
+<text x="156.0" y="230.5" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#000000" text-anchor="start" font-weight="400" font-style="normal">Yes</text>
+<polygon points="32.0,250.8 45.0,237.5 255.0,237.5 268.0,250.8 255.0,264.0 45.0,264.0" fill="#F4F5F7" stroke="#C9CED6" stroke-width="1"/>
+<text x="150.0" y="254.0" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#000000" text-anchor="middle" font-weight="700" font-style="normal">Ambiguous bases ≤ 1%?</text>
+<path d="M 150.0 264.0 L 150.0 286.0" fill="none" stroke="#8A929C" stroke-width="1" marker-end="url(#a)"/>
+<text x="156.0" y="279.0" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#000000" text-anchor="start" font-weight="400" font-style="normal">Yes</text>
+<polygon points="32.0,313.8 45.0,286.0 255.0,286.0 268.0,313.8 255.0,341.5 45.0,341.5" fill="#FCF3D7" stroke="#E3BC63" stroke-width="1"/>
+<text x="150.0" y="302.5" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#000000" text-anchor="middle" font-weight="700" font-style="normal">No known sequence issues?</text>
+<text x="150.0" y="317.0" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#000000" text-anchor="middle" font-weight="400" font-style="normal">(no indels or stop codons,</text>
+<text x="150.0" y="331.5" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#000000" text-anchor="middle" font-weight="400" font-style="normal">expected length)</text>
+<path d="M 268.0 153.8 L 392.0 153.8" fill="none" stroke="#8A929C" stroke-width="1"/>
+<text x="276.0" y="149.8" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#000000" text-anchor="start" font-weight="400" font-style="normal">No</text>
+<path d="M 268.0 202.2 L 392.0 202.2" fill="none" stroke="#8A929C" stroke-width="1"/>
+<text x="276.0" y="198.2" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#000000" text-anchor="start" font-weight="400" font-style="normal">No</text>
+<path d="M 268.0 250.8 L 392.0 250.8" fill="none" stroke="#8A929C" stroke-width="1"/>
+<text x="276.0" y="246.8" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#000000" text-anchor="start" font-weight="400" font-style="normal">No</text>
+<path d="M 268.0 313.8 L 392.0 313.8" fill="none" stroke="#8A929C" stroke-width="1"/>
+<text x="276.0" y="309.8" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#000000" text-anchor="start" font-weight="400" font-style="normal">No</text>
+<path d="M 150.0 341.5 L 150.0 363.5" fill="none" stroke="#8A929C" stroke-width="1" marker-end="url(#a)"/>
+<text x="156.0" y="356.5" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#000000" text-anchor="start" font-weight="400" font-style="normal">Yes</text>
+<rect x="32.0" y="363.5" width="236" height="103.0" rx="3" fill="#F4F5F7" stroke="#C9CED6" stroke-width="1"/>
+<text x="150.0" y="382.0" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#000000" text-anchor="middle" font-weight="700" font-style="normal">Rank candidates in the sample</text>
+<text x="61.1" y="396.5" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#000000" text-anchor="start" font-weight="400" font-style="normal">1. ≥ 10% of top candidate's reads</text>
+<text x="61.1" y="411.0" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#000000" text-anchor="start" font-weight="400" font-style="normal">2. Deeper taxonomy match</text>
+<text x="61.1" y="425.5" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#000000" text-anchor="start" font-weight="400" font-style="normal">3. Closest to target length</text>
+<text x="61.1" y="440.0" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#000000" text-anchor="start" font-weight="400" font-style="normal">4. Fewest ambiguous bases</text>
+<text x="61.1" y="454.5" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#000000" text-anchor="start" font-weight="400" font-style="normal">5. Most reads</text>
+<path d="M 268.0 415.0 L 392.0 415.0" fill="none" stroke="#8A929C" stroke-width="1"/>
+<text x="334.0" y="395.0" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#000000" text-anchor="middle" font-weight="400" font-style="normal">Below first, or</text>
+<text x="334.0" y="409.5" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#000000" text-anchor="middle" font-weight="400" font-style="normal">tied for first</text>
+<path d="M 150.0 466.5 L 150.0 496.5" fill="none" stroke="#8A929C" stroke-width="1" marker-end="url(#a)"/>
+<text x="156.0" y="485.5" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#000000" text-anchor="start" font-weight="400" font-style="normal">First rank</text>
+<rect x="65.0" y="496.5" width="170" height="32.5" rx="3" fill="#FFFFFF" stroke="#5F6670" stroke-width="2"/>
+<text x="150.0" y="516.0" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#000000" text-anchor="middle" font-weight="700" font-style="normal">Target sequence</text>
+<path d="M 392.0 153.8 L 392.0 496.5" fill="none" stroke="#8A929C" stroke-width="1" marker-end="url(#a)"/>
+<rect x="326.0" y="496.5" width="132" height="32.5" rx="3" fill="#FFFFFF" stroke="#5F6670" stroke-width="2"/>
+<text x="392.0" y="516.0" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#000000" text-anchor="middle" font-weight="700" font-style="normal">NTS sequences</text>
+<rect x="32.0" y="551.0" width="20" height="14" rx="2" fill="#FCF3D7" stroke="#E3BC63"/>
+<text x="60.0" y="563.0" font-family="Arial,Helvetica,sans-serif" font-size="15" fill="#000000" text-anchor="start" font-weight="400" font-style="normal">COI-5P only (full-length amplicon)</text>
+</svg>
